@@ -1,0 +1,36 @@
+---
+title: MoersbergerIT Open Data - German & EU Reference Datasets (35 CSV Tables)
+homepage: https://github.com/moersberger-cmd/moersberger-open-data
+category: Government
+description: 35 curated, source-verified machine-readable CSV reference tables for Germany and the EU under CC BY 4.0, including social security thresholds (2026/2027), labor law limits (ArbZG/JArbSchG), BetrKV operating costs, 524 monthly Bundesbank deposit interest rates since 1983, real estate transfer tax across all 16 federal states, statutory notice and administrative appeal deadlines, SGB XI care benefits, DIN ISO 2768-1 tolerances, EU public procurement thresholds (2026/2027), HACCP temperature limits, KMK grading scale, and email authentication RFC tables.
+version: 2026.12
+keywords:
+  - germany
+  - eu
+  - open-data
+  - government
+  - labor-law
+  - real-estate
+  - public-procurement
+  - din
+  - csv
+image:
+temporal: 1983/2027
+spatial: Germany, European Union
+access_level: public
+copyrights: Creative Commons Attribution 4.0 International (CC BY 4.0)
+accrual_periodicity: quarterly
+specification: https://github.com/moersberger-cmd/moersberger-open-data/blob/main/datapackage.json
+data_quality: true
+data_dictionary: https://github.com/moersberger-cmd/moersberger-open-data/blob/main/README.md
+language: de
+license: CC-BY-4.0
+publisher: Marvin Mörsberger (MoersbergerIT)
+organization: MoersbergerIT
+issued_time: 2026-12-17
+sources:
+  - https://github.com/moersberger-cmd/moersberger-open-data
+  - https://doi.org/10.5281/zenodo.25341210
+  - https://doi.org/10.5281/zenodo.25341214
+  - https://doi.org/10.5281/zenodo.25341216
+  - https://doi.org/10.5281/zenodo.25341220

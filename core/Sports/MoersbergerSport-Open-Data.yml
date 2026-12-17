@@ -1,0 +1,34 @@
+---
+title: MoersbergerSport Open Sports Datasets (Cycling, Running, Triathlon, Swimming, Strength & Climbing)
+homepage: https://github.com/moersberger-cmd/moersbergersport-open-data
+category: Sports
+description: 8 curated, source-verified CSV sports datasets under CC BY 4.0 covering cycling (141 hookless road and gravel tires with max pressure and ETRTO), running (40 World Athletics approved road shoes), triathlon (DTU/World Triathlon wetsuit water temperature limits), swimming (World Aquatics 2025 base times), strength and HYROX (IPF GL, DOTS, Wilks 2020 coefficients and division weights), NWS windchill matrix, and UIAA/DAV climbing and bouldering grade conversions.
+version: 2026.12
+keywords:
+  - sports
+  - cycling
+  - running
+  - triathlon
+  - swimming
+  - powerlifting
+  - hyrox
+  - climbing
+  - open-data
+image:
+temporal: 2025/2026
+spatial: Global, Germany
+access_level: public
+copyrights: Creative Commons Attribution 4.0 International (CC BY 4.0)
+accrual_periodicity: quarterly
+specification:
+data_quality: true
+data_dictionary: https://github.com/moersberger-cmd/moersbergersport-open-data/blob/main/README.md
+language: de
+license: CC-BY-4.0
+publisher: Marvin Mörsberger (MoersbergerIT)
+organization: MoersbergerIT
+issued_time: 2026-12-17
+sources:
+  - https://github.com/moersberger-cmd/moersbergersport-open-data
+  - https://doi.org/10.5281/zenodo.25334971
+  - https://huggingface.co/datasets/moersbergerit/moersbergersport-open-data
