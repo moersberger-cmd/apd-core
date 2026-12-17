@@ -1,0 +1,41 @@
+---
+title: MoersbergerTools Open Data Germany (2026/2027)
+homepage: https://www.moersbergertools.de/daten/
+category: Government
+description: Six verified, machine-readable CC-BY-4.0 CSV reference datasets for Germany (2026/2027) covering statutory per diem meal allowances (§ 9 Abs. 4a EStG), retention periods (§ 147 AO, § 257 HGB, BEG IV), inheritance tax allowances and rates (§§ 15–19 ErbStG), SGB XI care grades and benefits, DIN A0–A8 paper sizes in pixels, and email/messenger attachment limits.
+version: 2026.12
+keywords: Germany, open data, German tax law, retention periods, inheritance tax, care grades SGB XI, per diem allowances, DIN paper sizes, CSV
+temporal: 2026-2027
+spatial: Germany
+access_level: public
+data_quality: true
+data_dictionary: https://github.com/moersberger-cmd/moersberger-open-data/blob/main/datapackage.json
+language: de
+license: CC BY 4.0
+publisher:
+  - name: MoersbergerTools (MoersbergerIT)
+    web: https://www.moersbergertools.de/
+organization:
+  - name: MoersbergerIT
+    web: https://www.moersbergerit.de/
+issued_time: 2026-12-17
+sources:
+  - name: Verpflegungsmehraufwand 2026/2027 CSV
+    access_url: https://www.moersbergertools.de/daten/verpflegungsmehraufwand-2026-2027.csv
+  - name: Aufbewahrungsfristen Deutschland CSV
+    access_url: https://www.moersbergertools.de/daten/aufbewahrungsfristen-deutschland.csv
+  - name: Erbschaftsteuer Freibetraege und Steuersaetze CSV
+    access_url: https://www.moersbergertools.de/daten/erbschaftsteuer-freibetraege-steuersaetze.csv
+  - name: Pflegegrad Leistungen SGB XI CSV
+    access_url: https://www.moersbergertools.de/daten/pflegegrad-leistungen-sgb-xi.csv
+  - name: Papierformate DIN A0-A8 Pixel 300 DPI CSV
+    access_url: https://www.moersbergertools.de/daten/papierformate-din-pixel-300dpi.csv
+  - name: Dateigroessen-Limits E-Mail und Messenger CSV
+    access_url: https://www.moersbergertools.de/daten/dateigroessen-limits-email-messenger.csv
+references:
+  - title: Zenodo Archive (DOI 10.5281/zenodo.25333467)
+    reference: https://doi.org/10.5281/zenodo.25333467
+  - title: GitHub Open Data Mirror (Frictionless Data)
+    reference: https://github.com/moersberger-cmd/moersberger-open-data
+  - title: Hugging Face Dataset Mirror
+    reference: https://huggingface.co/datasets/moersbergerit/moersbergertools-open-data-germany-2026-2027
